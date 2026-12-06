@@ -1,3 +1,6 @@
 .claude/settings.local.json
 .DS_Store
 *.swp
+
+# Ideas evaluadas: solo locales, nunca se suben
+informes/

@@ -6,7 +6,7 @@ Esta carpeta no es un proyecto de software. Es un **laboratorio de agentes espec
 
 - `.claude/agents/*.md` — un archivo por agente (frontmatter YAML + system prompt).
 - `.claude/skills/panel/SKILL.md` — coordinador del panel (`/panel`): elige expertos, los consulta en paralelo y consolida.
-- `informes/` — informes consolidados del panel, guardados como `AAAA-MM-DD-tema.md`.
+- `informes/` — informes consolidados del panel, guardados como `AAAA-MM-DD-tema.md`. Solo locales (no se suben a git).
 
 ## Agentes disponibles
 
@@ -49,7 +49,7 @@ Esta carpeta no es un proyecto de software. Es un **laboratorio de agentes espec
 ## Repositorio
 
 - GitHub: https://github.com/cmonttf/agentes (público). Rama principal: `main`.
-- Los informes en `informes/` se versionan; no incluir en ellos datos personales ni información confidencial.
+- **Las ideas no se suben**: `informes/` está en `.gitignore` y nunca se versiona ni se publica. Las ideas solo se analizan localmente. Al repositorio solo van los agentes, la skill `/panel` y la documentación.
 
 ## Uso
 

@@ -19,7 +19,7 @@ Laboratorio de agentes especializados para [Claude Code](https://claude.com/clau
    > /panel <idea>
    > /panel todos <idea>
 
-   `/panel` elige a los expertos pertinentes, los consulta en paralelo y entrega un informe consolidado que guarda en `informes/`.
+   `/panel` elige a los expertos pertinentes, los consulta en paralelo y entrega un informe consolidado que guarda en `informes/`. Esa carpeta está excluida de git: las ideas evaluadas nunca se suben al repositorio.
 
 ## Agentes
 
@@ -56,7 +56,7 @@ Laboratorio de agentes especializados para [Claude Code](https://claude.com/clau
 .claude/
   agents/        # un archivo .md por agente (frontmatter + system prompt)
   skills/panel/  # coordinador del panel (/panel)
-informes/        # informes consolidados del panel
+informes/        # informes del panel (solo locales, excluidos de git)
 CLAUDE.md        # instrucciones y convenciones del laboratorio
 ```
 

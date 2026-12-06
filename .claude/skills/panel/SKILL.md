@@ -81,4 +81,6 @@ No copies los informes completos: sintetiza. Si el usuario quiere el detalle de 
 
 Guarda el informe consolidado en `informes/AAAA-MM-DD-<tema-corto>.md` (crea la carpeta si no existe), incluyendo al final un anexo con los informes completos de cada experto. Indica al usuario la ruta del archivo.
 
+Los informes son **solo locales**: `informes/` está en `.gitignore`. Nunca hagas commit ni push de un informe ni de la idea evaluada, aunque se suban otros cambios del laboratorio.
+
 Responde siempre en español.
