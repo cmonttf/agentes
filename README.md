@@ -41,6 +41,8 @@ Laboratorio de agentes especializados para [Claude Code](https://claude.com/clau
 | `experto-gestion-proyectos` | Francisca | ¿Cómo lo ejecuto y en cuánto tiempo? |
 | `arquitecto-tecnico` | Sebastián | ¿Es técnicamente factible y qué se puede romper? |
 | `experto-comunicacion` | Isabel | ¿Se entiende y convence lo que escribí? |
+| `cliente-joven-hombre` | Matías (19) | ¿A un joven le interesa, lo pagaría y lo compartiría? |
+| `cliente-joven-mujer` | Javiera (19) | ¿A una joven le interesa, confía y lo recomendaría? |
 
 ## Estructura
 

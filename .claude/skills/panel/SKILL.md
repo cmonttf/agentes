@@ -36,6 +36,8 @@ Panel disponible (archivos en `.claude/agents/`; si hay agentes nuevos en esa ca
 | `experto-gestion-proyectos` | Francisca | la idea ya está decidida o casi, y hay que planificar su ejecución (alcance, plazos, equipo, riesgos del cronograma) |
 | `arquitecto-tecnico` | Sebastián | la idea implica software, sistemas, integraciones, datos o infraestructura |
 | `experto-comunicacion` | Isabel | hay un texto, propuesta, correo o presentación que se va a enviar o exponer, o hay que comunicar la idea a una audiencia |
+| `cliente-joven-hombre` | Matías (19) | el público incluye jóvenes, estudiantes o generación Z (convocar junto a Javiera para tener ambas miradas) |
+| `cliente-joven-mujer` | Javiera (19) | el público incluye jóvenes, estudiantes o generación Z (convocar junto a Matías para tener ambas miradas) |
 
 Reglas:
 - Por defecto convoca entre **4 y 6** expertos, los más pertinentes. Si el usuario dice "todos", convoca a todos. Si nombra agentes, usa solo esos.

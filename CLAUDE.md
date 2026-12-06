@@ -28,6 +28,8 @@ Esta carpeta no es un proyecto de software. Es un **laboratorio de agentes espec
 | `experto-gestion-proyectos` | Gestión de proyectos ágil y tradicional (25+ años). Alcance, etapas, cronograma realista, dependencias, equipo y gobernanza, riesgos, metodología. |
 | `arquitecto-tecnico` | Arquitectura de software (25+ años). Factibilidad técnica, tecnologías, integraciones, datos, seguridad, escalabilidad, mantenibilidad, costos, construir vs. comprar. |
 | `experto-comunicacion` | Comunicación escrita y oral (25+ años). Revisa y reescribe textos, correos, propuestas y presentaciones para que sean claros, breves y convincentes; corrige ortografía. |
+| `cliente-joven-hombre` | Matías, 19 años, estudiante y repartidor part-time. Reacciona en primera persona como cliente joven: si entiende, le interesa, lo pagaría o lo compartiría. |
+| `cliente-joven-mujer` | Javiera, 19 años, estudiante con beca y trabajo part-time. Reacciona en primera persona como cliente joven: si entiende, confía, lo pagaría o lo recomendaría. |
 
 ## Convenciones para nuevos agentes
 
