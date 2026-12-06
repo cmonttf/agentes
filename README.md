@@ -43,6 +43,12 @@ Laboratorio de agentes especializados para [Claude Code](https://claude.com/clau
 | `experto-comunicacion` | Isabel | ¿Se entiende y convence lo que escribí? |
 | `cliente-joven-hombre` | Matías (19) | ¿A un joven le interesa, lo pagaría y lo compartiría? |
 | `cliente-joven-mujer` | Javiera (19) | ¿A una joven le interesa, confía y lo recomendaría? |
+| `cliente-hombre-30` | Felipe (30) | ¿Le sirve a un padre joven con poco tiempo y presupuesto ajustado? |
+| `cliente-mujer-30` | Camila (30) | ¿Convence a una profesional independiente, digital y exigente? |
+| `cliente-hombre-50` | Rodrigo (50) | ¿Confía y le ve beneficio un dueño de pyme pragmático? |
+| `cliente-mujer-50` | Verónica (50) | ¿Le simplifica la vida a una mujer que trabaja y cuida a su familia? |
+| `cliente-hombre-60` | Luis (60) | ¿Lo entiende, puede usarlo y le parece seguro alguien por jubilar? |
+| `cliente-mujer-60` | Gloria (60) | ¿Es simple, barato y confiable para una adulta mayor emprendedora? |
 
 ## Estructura
 

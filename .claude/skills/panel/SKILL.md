@@ -36,11 +36,19 @@ Panel disponible (archivos en `.claude/agents/`; si hay agentes nuevos en esa ca
 | `experto-gestion-proyectos` | Francisca | la idea ya está decidida o casi, y hay que planificar su ejecución (alcance, plazos, equipo, riesgos del cronograma) |
 | `arquitecto-tecnico` | Sebastián | la idea implica software, sistemas, integraciones, datos o infraestructura |
 | `experto-comunicacion` | Isabel | hay un texto, propuesta, correo o presentación que se va a enviar o exponer, o hay que comunicar la idea a una audiencia |
-| `cliente-joven-hombre` | Matías (19) | el público incluye jóvenes, estudiantes o generación Z (convocar junto a Javiera para tener ambas miradas) |
-| `cliente-joven-mujer` | Javiera (19) | el público incluye jóvenes, estudiantes o generación Z (convocar junto a Matías para tener ambas miradas) |
+**Clientes simulados por edad** (se convocan en pares hombre/mujer del rango de edad del público):
+
+| Rango | Agentes | Convocar cuando el público incluya… |
+|---|---|---|
+| 19 años | `cliente-joven-hombre` (Matías), `cliente-joven-mujer` (Javiera) | jóvenes, estudiantes, generación Z |
+| 30 años | `cliente-hombre-30` (Felipe), `cliente-mujer-30` (Camila) | adultos jóvenes, familias jóvenes, profesionales independientes (25-40) |
+| 50 años | `cliente-hombre-50` (Rodrigo), `cliente-mujer-50` (Verónica) | adultos de 45-60, dueños de pymes, trabajadores del sector público, cuidadores |
+| 60 años | `cliente-hombre-60` (Luis), `cliente-mujer-60` (Gloria) | personas de 55+, microemprendedoras, o cuando importe la accesibilidad |
+
+`cliente-esceptico` (Patricia, 52) es una voz desconfiada genérica: úsala cuando no haya un rango de edad claro o se quiera el escenario más difícil.
 
 Reglas:
-- Por defecto convoca entre **4 y 6** expertos, los más pertinentes. Si el usuario dice "todos", convoca a todos. Si nombra agentes, usa solo esos.
+- Por defecto convoca entre **4 y 6** expertos, los más pertinentes. Los clientes simulados no cuentan en ese límite: agrega como máximo 2 rangos de edad (4 clientes) según el público, salvo que el usuario pida otros. Si el usuario dice "todos", convoca a todos. Si nombra agentes, usa solo esos.
 - Muestra al usuario, en una línea por experto, a quiénes convocas y por qué (y a quiénes dejas fuera, en una línea total). No esperes confirmación salvo que el usuario lo haya pedido.
 
 ## Paso 3 — Consultar en paralelo

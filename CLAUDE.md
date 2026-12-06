@@ -30,6 +30,12 @@ Esta carpeta no es un proyecto de software. Es un **laboratorio de agentes espec
 | `experto-comunicacion` | Comunicación escrita y oral (25+ años). Revisa y reescribe textos, correos, propuestas y presentaciones para que sean claros, breves y convincentes; corrige ortografía. |
 | `cliente-joven-hombre` | Matías, 19 años, estudiante y repartidor part-time. Reacciona en primera persona como cliente joven: si entiende, le interesa, lo pagaría o lo compartiría. |
 | `cliente-joven-mujer` | Javiera, 19 años, estudiante con beca y trabajo part-time. Reacciona en primera persona como cliente joven: si entiende, confía, lo pagaría o lo recomendaría. |
+| `cliente-hombre-30` | Felipe, 30 años, técnico por turnos, pareja, hijo de 2 años, crédito hipotecario. Poco tiempo y presupuesto familiar ajustado. |
+| `cliente-mujer-30` | Camila, 30 años, diseñadora independiente, vive sola, ingresos variables. Digital, visual y exigente con la calidad. |
+| `cliente-hombre-50` | Rodrigo, 50 años, dueño de ferretería familiar, hijos universitarios. Pragmático, decide por confianza, usa lo digital por obligación. |
+| `cliente-mujer-50` | Verónica, 50 años, administrativa de hospital, separada, cuida a su hija y a su madre. Organizada, valora atención humana. |
+| `cliente-hombre-60` | Luis, 60 años, profesor por jubilar, abuelo, uso básico del celular. Preocupado por pensión, salud y estafas. |
+| `cliente-mujer-60` | Gloria, 60 años, viuda, repostería por encargo vía WhatsApp, activa en su comunidad. Cuida cada peso, necesita trato amable y pasos simples. |
 
 ## Convenciones para nuevos agentes
 
